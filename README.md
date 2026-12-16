@@ -1,16 +1,19 @@
-## Hi there 👋
+# Saoud Shammoh
 
-<!--
-**SaoudShammoh/SaoudShammoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineering · Power & Energy Systems · UNC Charlotte ’26**
 
-Here are some ideas to get you started:
+I’m interested in how electrical systems behave under load. In the lab, I’ve measured three-phase power, tested transformer banks and worked with inverter controls. I especially enjoy tracing a difference between a calculation and a bench measurement back to the circuit or test setup.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Charlotte, NC. Open to entry-level power systems, electrical design and testing roles across the U.S. · [LinkedIn](https://www.linkedin.com/in/saoud-shammoh-43856a387/)
+
+## Selected engineering projects
+
+| Project | Engineering question |
+| --- | --- |
+| [Three-phase power and transformer testing](power.md) | How does winding configuration change the voltage ratio measured at the terminals? |
+| [PV inverter control and DC–DC conversion](converters.md) | What changes when a controller uses measured current as feedback? |
+| [Signals & Sensors Explorer](signals.md) | How can visitors see their voice turn into binary data in real time? |
+| [Residential solar sizing](solar.md) | What annual output would a 2.4 kW array need to cover household demand? |
+| [Analog amplifier testing](analog.md) | How closely did Multisim predictions match bench measurements? |
+
+These projects come from my electrical engineering coursework and senior design work at UNC Charlotte.
