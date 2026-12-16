@@ -8,6 +8,10 @@ Based in Charlotte, NC. Open to entry-level power systems, electrical design and
 
 ## Selected engineering projects
 
+[![Measured secondary voltage across five transformer-bank configurations](banks.png)](power.md)
+
+With nearly the same primary voltage, I measured **31.3 V in wye–delta** and **95.07 V in delta–wye**. [See the test data and calculations](power.md).
+
 | Project | Engineering question |
 | --- | --- |
 | [Three-phase power and transformer testing](power.md) | How does winding configuration change the voltage ratio measured at the terminals? |

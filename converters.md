@@ -6,7 +6,19 @@ My team used MATLAB/Simulink and Embedded Coder with a TI C2000 F28379D LaunchPa
 
 In the open-loop experiment, sinusoidal PWM set the switching pattern. In the closed-loop experiment, the controller compared the current reference with sampled current. We adjusted the proportional and integral gains and observed the resulting AC waveform.
 
-The distinction matters when interpreting a scope trace. A sinusoidal shape alone tells me little about tracking accuracy. To quantify it, I would overlay reference and measured current, then compare amplitude and phase under the same load.
+### From current error to duty cycle
+
+![Simulink current controller with a summing junction, PI block and enable switch](pi.png)
+
+*Our closed-loop lab report, Figure 5. The model shows proportional gain 0.9 and integral gain 0.005.*
+
+The controller subtracts the filtered current measurement from the sinusoidal reference. The proportional term responds to the present error. The integral term accumulates persistent error. The enable switch determines whether the controller output reaches the duty-cycle calculation.
+
+![Oscilloscope display showing a repeating yellow output waveform](scope.jpg)
+
+*Our lab capture, Figure 9. The procedure specified a 20 V DC supply and a 5 V peak sinusoidal target. The photograph records the output shape.*
+
+A sinusoidal shape alone tells me little about tracking accuracy. To quantify it, I would overlay reference and measured current, then compare amplitude and phase under the same load.
 
 ## Buck and boost analysis · Fall 2026
 

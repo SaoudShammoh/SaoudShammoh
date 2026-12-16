@@ -4,6 +4,14 @@
 
 A visitor speaks into a microphone and sees a live waveform on one display. A second display breaks the signal into samples, maps each sample to one of eight levels and shows its three-bit code. Turning a knob changes the signal on screen.
 
+## From a sample to three bits
+
+![Diagram of four quantized levels and their three-bit codes](adc.png)
+
+*I redrew these four codes from our prototype’s simulation screen. The demo used a simulated input while the USB microphone was disconnected.*
+
+The first four codes shown are **011, 100, 011 and 011**. Reading them as unsigned binary gives levels **3, 4, 3 and 3**. That small change makes a useful teaching example. Moving up by one level can flip all three bits.
+
 ## My contributions
 
 - Prototyped an Arduino ADC display with LED and binary output modes.

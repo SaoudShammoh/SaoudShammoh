@@ -4,6 +4,21 @@
 
 Our study considered a home using **3,650 kWh per year** and a proposed **2.4 kW photovoltaic array**. We reviewed PVWatts production estimates, battery options, equipment specifications and project costs.
 
+## A small change flips the annual balance
+
+![Monthly comparison of a scaled 2.4 kW array, a 5 percent uplift scenario and household demand](solar.png)
+
+I scaled the study’s monthly 4 kW PVWatts estimates by 2.4 / 4, then tested the report’s assumed 5% improvement from tilt. The design needs about **3.5%** more energy than the scaled baseline to break even.
+
+| Scenario | Annual generation | Balance against demand |
+| --- | ---: | ---: |
+| Scaled baseline | 3,527 kWh | −123 kWh |
+| With assumed 5% uplift | 3,703 kWh | +53 kWh |
+
+Even with the adjustment, **five months fall short**. December has the largest deficit, about 91 kWh. I would check the actual roof tilt and shading in a site-specific model before relying on that narrow annual surplus.
+
+*Source: ECGR 3157 solar design study, monthly AC energy table. The monthly entries total 5,878 kWh for 4 kW. The report rounds that to 5,880 kWh. I used the monthly entries and assumed 10 kWh of demand per day in a 365-day year.*
+
 ## A check on array sizing
 
 I used the design figures to calculate the annual production needed to offset the household’s energy use.
