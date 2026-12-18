@@ -4,9 +4,9 @@
 
 My team used MATLAB/Simulink and Embedded Coder with a TI C2000 F28379D LaunchPad. We examined switching signals and AC output on an oscilloscope.
 
-In the open-loop experiment, sinusoidal PWM set the switching pattern. In the closed-loop experiment, the controller compared the current reference with sampled current. We adjusted the proportional and integral gains and observed the resulting AC waveform.
+In the open-loop experiment, sinusoidal PWM set the switching pattern. In the closed-loop experiment, the controller compared the current reference with sampled current. The closed-loop model used proportional and integral gains of 0.9 and 0.005, respectively. The team report includes oscilloscope captures of inverter output.
 
-### From current error to duty cycle
+### Current feedback and duty cycle
 
 ![Simulink current controller with a summing junction, PI block and enable switch](pi.png)
 
@@ -18,12 +18,12 @@ The controller subtracts the filtered current measurement from the sinusoidal re
 
 *Our lab capture, Figure 9. The procedure specified a 20 V DC supply and a 5 V peak sinusoidal target. The photograph records the output shape.*
 
-A sinusoidal shape alone tells me little about tracking accuracy. To quantify it, I would overlay reference and measured current, then compare amplitude and phase under the same load.
+The capture shows waveform shape. Quantifying current tracking would require comparing reference and measured current amplitude and phase under the same load.
 
 ## Buck and boost analysis · Fall 2026
 
 I worked through duty cycle, inductor current ripple, capacitor voltage ripple and averaged state-space models for DC–DC converters.
 
-For an ideal buck converter in continuous conduction, the inductor’s average voltage over a switching period is zero. For a 48 V input and 12 V output, the ideal duty cycle is **12 / 48 = 25%**. The inductor sees +36 V during the on interval and −12 V during the off interval. The weighted average is 0.25 × 36 − 0.75 × 12 = 0 V.
+A worked example from the converter coursework: for an ideal buck converter in continuous conduction, the inductor’s average voltage over a switching period is zero. For a 48 V input and 12 V output, the ideal duty cycle is **12 / 48 = 25%**. The inductor sees +36 V during the on interval and −12 V during the off interval. The weighted average is 0.25 × 36 − 0.75 × 12 = 0 V.
 
 [All projects](README.md)
