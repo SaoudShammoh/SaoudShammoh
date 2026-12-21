@@ -1,8 +1,12 @@
 # Residential solar sizing
 
-**Junior Design · Summer 2025 · Team design study**
+**Junior Design · Summer 2025 · Individual design study**
 
-Our residential PV design study considered a home using **3,650 kWh per year**. We compared PVWatts production estimates, battery options, equipment specifications and project costs. The report included a 2.4 kW sizing estimate and a separate roof layout using ten 440 W modules (4.4 kW).
+I independently evaluated a residential photovoltaic system for a home consuming **3,650 kWh per year** in Charlotte, North Carolina.
+
+My design study compared solar panel technologies, PVWatts production estimates, inverters, battery storage, equipment specifications, project economics and installation requirements. The report included a 2.4 kW sizing estimate and a separate roof layout using ten 440 W modules (4.4 kW).
+
+In retrospect, I would favor a separately sized inverter and battery bank for greater flexibility in component selection, capacity sizing and future upgrades.
 
 ## Monthly energy calculation
 
