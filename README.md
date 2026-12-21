@@ -21,5 +21,6 @@ Based in Charlotte, NC. Open to entry-level power systems, electrical design and
 | [Signals & Sensors Explorer](signals.md) | Senior Design |
 | [Residential solar sizing](solar.md) | Junior Design |
 | [Analog amplifier testing](analog.md) | Electronics |
+| [Op-amp PCB design in Altium Designer](pcb.md) | Junior Design |
 
 The project pages include original lab results and figures, along with calculations and illustrations prepared afterward from the coursework records.
